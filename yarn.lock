@@ -13562,11 +13562,11 @@ __metadata:
   linkType: hard
 
 "stringz@npm:^2.1.0":
-  version: 2.1.0
-  resolution: "stringz@npm:2.1.0"
+  version: 2.1.1
+  resolution: "stringz@npm:2.1.1"
   dependencies:
     char-regex: "npm:^1.0.2"
-  checksum: 10c0/bc4ff36d98469f07cd7d2221067d9480b3460c3b1266585a1dccae0aee75cd3ae1fe72f23816af017585965791e410b19d8f73a75ad7189f2e836c9ee48c49f9
+  checksum: 10c0/b245a76cbae0a075158dbc2714ca19c528567163ae8cfda36091e3d0c430a60e1cc83b4c7896526ed2d1fc228fe7f5e0b7efa3e55e17da813d82e9f71d87065f
   languageName: node
   linkType: hard
 
